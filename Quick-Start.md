@@ -10,6 +10,8 @@ First of all, you should have Python 3 installed. The installation process is di
 ## Installing Pygame
 Pygame is a library/framework that helps with the tedious parts of building a game engine, and since this project's focus is not on building a game engine we use Pygame to make our lives easier and use that saved time in more important things. Please follow [these docs](https://www.pygame.org/wiki/GettingStarted) to install pygame. (You're almost done!)
 
+> If you are interested in a true game engine project you can check out [The One Engine](https://github.com/santyarellano/The-One-Engine), which I've been building from scratch with the purpose of learning and I'll be (slowly) adding documentation for everyone who wants to learn about it.
+
 > It may occur that you don't have Pip installed (which is required to install pygame), in that case, follow these resources according to your OS (remember we're using python 3): [Windows](https://phoenixnap.com/kb/install-pip-windows), [Linux distros](https://stackoverflow.com/questions/6587507/how-to-install-pip-with-python-3), [Mac OS](https://stackoverflow.com/questions/20082935/how-to-install-pip-for-python-3-on-mac-os-x).
 
 ## Installing Numpy
