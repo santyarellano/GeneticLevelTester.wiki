@@ -9,7 +9,7 @@ I'll divide the documentation of this project in modules so you can go and read 
 
 * [The Level Editor](https://github.com/santyarellano/GeneticLevelTester/wiki/Level-Editor)
 * [The Settings File](https://github.com/santyarellano/GeneticLevelTester/wiki/The-Settings-File)
-* The Genetic Algorithm
+* [The Genetic Algorithm](https://github.com/santyarellano/GeneticLevelTester/wiki/The-Genetic-Algorithm)
 * Attempting to optimize performance with concurrency
 * Attempting to optimize performance with parallelism
 
