@@ -11,7 +11,7 @@ I'll divide the documentation of this project in modules so you can go and read 
 * [The Settings File](https://github.com/santyarellano/GeneticLevelTester/wiki/The-Settings-File)
 * [The Genetic Algorithm](https://github.com/santyarellano/GeneticLevelTester/wiki/The-Genetic-Algorithm)
 * [Attempting to optimize performance with concurrency](https://github.com/santyarellano/GeneticLevelTester/wiki/Optimizing-With-Concurrency)
-* [Attempting to optimize performance with parallelism](https://github.com/santyarellano/GeneticLevelTester/wiki/Optimizing-With-Paralellism)
+* [Attempting to optimize performance with parallelism](https://github.com/santyarellano/GeneticLevelTester/wiki/Optimizing-With-Parallelism)
 
 
 > Remember this project is using Python 3 as main language and that some libraries are required, [see here](https://github.com/santyarellano/GeneticLevelTester/wiki/Quick-Start) how to get it working before modifying anything.
