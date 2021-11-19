@@ -14,3 +14,8 @@ Pygame is a library/framework that helps with the tedious parts of building a ga
 
 ## Installing Numpy
 Even though numpy has some very powerful features, I ended up using it for very trivial tasks, yet you will still need to install it. Please install it with pip using `pip install numpy`.
+
+# Running the project
+After installing everything you should be able to open the main.py file and execute the project (there are multiple ways to do so but you can try opening your terminal and running in the folder `python3 main.py`). You should see something like this on a new window.
+
+(I need to add a GIF in here).
