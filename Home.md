@@ -14,4 +14,4 @@ I'll divide the documentation of this project in modules so you can go and read 
 * Attempting to optimize performance with parallelism
 
 
-> Remember this project is using Python 3 as main language and that some libraries are required, see here how to get it working before modifying anything.
+> Remember this project is using Python 3 as main language and that some libraries are required, [see here](https://github.com/santyarellano/GeneticLevelTester/wiki/Quick-Start) how to get it working before modifying anything.
