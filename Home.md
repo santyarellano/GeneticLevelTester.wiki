@@ -8,7 +8,7 @@ Before diving into the documentation, you should go through the [quick start](ht
 I'll divide the documentation of this project in modules so you can go and read about the parts that you care about. Here are the modules of the project (although you can find them in the right side panel of this wiki):
 
 * [The Level Editor](https://github.com/santyarellano/GeneticLevelTester/wiki/Level-Editor)
-* The Settings File
+* [The Settings File](https://github.com/santyarellano/GeneticLevelTester/wiki/The-Settings-File)
 * The Genetic Algorithm
 * Attempting to optimize performance with concurrency
 * Attempting to optimize performance with parallelism
