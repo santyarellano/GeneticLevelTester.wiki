@@ -18,4 +18,6 @@ Even though numpy has some very powerful features, I ended up using it for very 
 # Running the project
 After installing everything you should be able to open the main.py file and execute the project (there are multiple ways to do so but you can try opening your terminal and running in the folder `python3 main.py`). You should see something like this on a new window.
 
-(I need to add a GIF in here).
+![screenshot of level tester running.](https://github.com/santyarellano/GeneticLevelTester/blob/master/wiki_src/screenshot.png)
+
+Cool! Now you can start tweaking the project 😄 
