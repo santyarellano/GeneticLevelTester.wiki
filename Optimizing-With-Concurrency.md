@@ -1,1 +1,3 @@
-Coming soon...
+If you run the project, you might notice that even though it's not insanely slow to run, it does take some time to go through each generation, specially if you increase the brain size or the population size in the settings file. In order to improve the performance of the project there are 2 approaches I tried, one is with **Concurrency** and the other one is **Parallelism**. In this module we'll go through how I tried to use concurrency in this project.
+
+## What Is Concurrency?
