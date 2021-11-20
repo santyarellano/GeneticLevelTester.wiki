@@ -15,4 +15,38 @@ Either way, I decided to write the concurrency part of it in hopes of me being w
 
 ## Applying Concurrency
 
-First of all, we need to identify which part of the problem could benefit out of concurrency (or parallelism). If you have gone through the algorithm, you'll notice that the heaviest part of the problem is updating (aka, moving, and checking collisions) our instances. If you do the math you'll notice that if we have 100 instances being part of our population, and that we have around 50 tiles in our level, that means we're checking 5,000 times for collision each time we call our `update()` function, which is around 60 times per second when we're rendering (if you've gone through the settings file, you'll notice you can disable the rendering, which means the algorithm runs much faster). 
+First of all, we need to identify which part of the problem could benefit out of concurrency (or parallelism). If you have gone through the algorithm, you'll notice that the heaviest part of the problem is updating (aka, moving, and checking collisions) our instances. If you do the math you'll notice that if we have 100 instances being part of our population, and that we have around 50 tiles in our level, that means we're checking 5,000 times for collision each time we call our `update()` function, which is around 60 times per second when we're rendering (if you've gone through the settings file, you'll notice you can disable rendering, which means the algorithm runs much faster).
+
+Now, turning our attention to the code, we'll be using python's threading module. Here's the code (I'll explain it in a bit):
+
+
+        if settings.MODE == settings.Modes.concurrent:
+            # divide players for threads
+            chunks = np.array_split(groups.players_group, settings.SPLITS_N)
+            threads = []
+
+            for players in chunks:
+                th = threading.Thread(target=update_players, args=(
+                    players, groups.floor_tiles, settings.goal))
+                threads.append(th)
+
+            # start threads
+            for th in threads:
+                th.start()
+
+            # join threads (wait for 'em to finish)
+            for th in threads:
+                th.join()
+
+
+Here are the important points of that code:
+
+1. That first `if` we're just checking how we should run our update method (remember you can change the mode in the settings file).
+2. Then we're dividing our list of players in smaller chunks of equal size.
+3. We create a thread per each chunk of players we had and we give it the function update (which is what we want it to execute), the list of floor tiles, and the goal, which are required objects in our update function.
+4. We start those threads.
+5. We call `join()` for each thread so we wait for each chunk to finish before we continue with the genetic algorithm.
+
+If you run the project with the settings file using sequential mode, and then with concurrent mode, you'll notice that it runs even slower than the sequential mode, which is proof that it is not doing things at the same time (you can read about the GIL on python to learn more about why python can't run multiple threads at the same time).
+
+Now, without further delay, let's attempt to improve performance with parallelism.
