@@ -42,3 +42,6 @@ In order to improve the chances of our players to jump over that hole (or obstac
 And that's it, our 2 functions to improve our population, we just iterate over those 2 every N generations until they get to the goal. Once they get to the goal we rely solely on how many steps they took.
 
 ## Creating And Mutating Babies 👶 
+Now that we now how to choose our parents, we'll just use a regular crossing-genes technique to create the brain of our new babies, once that's done, we'll choose some steps on their brain and change them to a new random type of step (this mutation rate can be found in the settings file).
+
+And that's it! That's our genetic algorithm!
