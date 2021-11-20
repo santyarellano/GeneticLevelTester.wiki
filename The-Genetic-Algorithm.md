@@ -36,7 +36,7 @@ One solution to this problem could be only to increase the size of the brain of 
 
 The solution I came up with (a pretty hacky way to do it, I believe) was swapping the fitness function every N generations. 
 
-## Fitness based on steps 🦶 
+### Fitness based on steps 🦶 
 In order to improve the chances of our players to jump over that hole (or obstacle) I decided to use another fitness function, one in which we kept track of where the best player got in the past generation, and determine the fitness of our players based on how many steps they took to get to that point. If they took less steps it meant they were improving and therefore they became more capable of reproducing, this way they were able to make that jump in no time without sacrificing computational power.
 
 And that's it, our 2 functions to improve our population, we just iterate over those 2 every N generations until they get to the goal. Once they get to the goal we rely solely on how many steps they took.
