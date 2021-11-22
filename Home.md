@@ -15,6 +15,13 @@ As I mentioned above, using a genetic algorithm can be handy to get a number on 
 
 ![a simple level](https://github.com/santyarellano/GeneticLevelTester/blob/master/wiki_src/simple_level.png)
 
+Looks easy, right?
+Well, it took 67 generations to our genetic algorithm to reach that goal. Is it too few? Too many? Let's compare with a level which is obviously more difficult than going in a straight line towards the goal.
+
+![screenshot of level tester running.](https://github.com/santyarellano/GeneticLevelTester/blob/master/wiki_src/screenshot.png)
+
+Now it took 631 generations. And as you can see we now have a metric reference for us to decide if our levels are easy, medium or hard.
+
 ***
 
 
