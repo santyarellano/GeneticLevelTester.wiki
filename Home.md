@@ -13,7 +13,7 @@ So, how do we solve that problem? with a genetic algorithm!
 
 As I mentioned above, using a genetic algorithm can be handy to get a number on how difficult or easy was our level. Let's take for example this level.
 
-
+![a simple level](https://github.com/santyarellano/GeneticLevelTester/blob/master/wiki_src/simple_level.png)
 
 ***
 
